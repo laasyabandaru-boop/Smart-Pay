@@ -1,0 +1,8 @@
+services:
+  smartpay:
+    build: .
+    image: smartpay:latest
+    container_name: smartpay
+    ports:
+      - "8080:80"
+    restart: unless-stopped
